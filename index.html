@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GTA Mickey — Official Artist Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-KyZXEAg3QhqLMpG8r+Knujsl5+t1O7Ksd4e0iZ1nYxHo0d+6b1SfGxK0d9Y1tU0H4b8efN4aX1O4tY3d3p0RCg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="hero" id="home">
+    <div class="hero__content">
+      <p class="eyebrow">GTA Mickey</p>
+      <h1>Raw street energy meets melodic storytelling.</h1>
+      <p class="hero__copy">Discover new music, watch performance highlights, and book GTA Mickey for your next event.</p>
+      <div class="hero__actions">
+        <a href="#tracks" class="btn btn-primary">Listen Now</a>
+        <a href="#shows" class="btn btn-secondary">Tour Dates</a>
+      </div>
+    </div>
+    <div class="hero__visual">
+      <div class="hero__card">
+        <span class="badge">New</span>
+        <h2>Thugs Cry Too</h2>
+        <p>20-second preview available</p>
+        <button class="btn btn-primary" data-preview="thugs-cry-too">Preview Track</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section about" id="about">
+      <div class="section__inner">
+        <div class="section__text">
+          <p class="eyebrow">Artist Profile</p>
+          <h2>GTA Mickey</h2>
+          <p>GTA Mickey is a street-inspired hip-hop artist blending raw vocals, cinematic production, and performance-ready energy. Built to connect with fans through immersive music previews, tour updates, and direct booking.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Spotify"><i class="fab fa-spotify"></i></a>
+            <a href="#" aria-label="SoundCloud"><i class="fab fa-soundcloud"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="section__media">
+          <div class="media-card">Artist spotlight visuals go here.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tracks" id="tracks">
+      <div class="section__header">
+        <p class="eyebrow">Music Preview</p>
+        <h2>20-Second Preview Player</h2>
+      </div>
+      <div class="track-grid">
+        <article class="track-item">
+          <h3>Thugs Cry Too</h3>
+          <p>feat. Oga BG</p>
+          <button class="btn btn-tertiary" data-preview="thugs-cry-too">Play Preview</button>
+        </article>
+        <article class="track-item">
+          <h3>Inner Energy</h3>
+          <p>feat. 18illest</p>
+          <button class="btn btn-tertiary" data-preview="inner-energy">Play Preview</button>
+        </article>
+        <article class="track-item">
+          <h3>Get The Smoke</h3>
+          <p>2025 Remastered</p>
+          <button class="btn btn-tertiary" data-preview="get-the-smoke">Play Preview</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section shows" id="shows">
+      <div class="section__header">
+        <p class="eyebrow">Tour Dates</p>
+        <h2>Upcoming Shows</h2>
+      </div>
+      <div class="show-grid">
+        <article class="show-card">
+          <p class="show-date">June 14, 2026</p>
+          <h3>Downtown Stage</h3>
+          <p>Live set with special guests.</p>
+          <a href="#" class="btn btn-secondary">Tickets</a>
+        </article>
+        <article class="show-card">
+          <p class="show-date">July 02, 2026</p>
+          <h3>City Festival</h3>
+          <p>Festival performance with new visuals.</p>
+          <a href="#" class="btn btn-secondary">Tickets</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section videos" id="videos">
+      <div class="section__header">
+        <p class="eyebrow">Video Gallery</p>
+        <h2>Stage Performance Highlights</h2>
+      </div>
+      <div class="video-grid">
+        <div class="video-card">Video thumbnail 1</div>
+        <div class="video-card">Video thumbnail 2</div>
+        <div class="video-card">Video thumbnail 3</div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="section__inner split">
+        <div>
+          <p class="eyebrow">Booking</p>
+          <h2>Contact & Booking</h2>
+          <p>Book GTA Mickey for shows, features, or brand partnerships. Send your request and details through the contact form.</p>
+          <div class="info-list">
+            <div><strong>Email</strong><span>bookings@gta-mickey.com</span></div>
+            <div><strong>Instagram</strong><span>@gta_mickey.mh</span></div>
+          </div>
+        </div>
+        <form class="contact-form">
+          <label>
+            Name
+            <input type="text" placeholder="Your name" />
+          </label>
+          <label>
+            Email
+            <input type="email" placeholder="you@example.com" />
+          </label>
+          <label>
+            Message
+            <textarea placeholder="Tell us about your request"></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>GTA Mickey — Official Artist Website</p>
+  </footer>
+
+  <div class="modal" id="streamingModal" aria-hidden="true">
+    <div class="modal__dialog">
+      <button class="modal__close" aria-label="Close">×</button>
+      <h2>Stream the Full Track</h2>
+      <p>Enjoy the full experience on your favorite platform.</p>
+      <div class="stream-grid">
+        <a href="#" class="stream-btn stream-spotify">Spotify</a>
+        <a href="#" class="stream-btn stream-apple">Apple Music</a>
+        <a href="#" class="stream-btn stream-soundcloud">SoundCloud</a>
+        <a href="#" class="stream-btn stream-youtube">YouTube Music</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
